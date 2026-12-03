@@ -20,7 +20,7 @@ $^1$Johns Hopkins Bloomberg School of Public Health \\
 $^2$Boston University\\
 $^3$Princeton University\\
 *email: \texttt{jleek@jhsph.edu}}
-\date{Modified: October 24, 2011  Compiled: \today}
+\date{Modified: December 3, 2026  Compiled: \today}
 \maketitle
 
 \tableofcontents
@@ -138,7 +138,7 @@ The next step is to calculate the test statistics using the \Rfunction{eBayes} f
 
 <<input>>=
 eb = eBayes(fitContrasts)
-topTableF(eb, adjust="BH")
+topTable(eb, adjust.method="BH")
 @
 
 
